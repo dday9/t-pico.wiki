@@ -23,7 +23,10 @@ Here's a minimal example:
 </head>
 <body>
 	<main>
-		<h1>Bonjour, Cher!</h1>
+		<hgroup>
+			<h1>Comment ça va</h1>
+			<p>How's you momma and them?</p>
+		</group>
 		<p>Semantic HTML, styled automatically.</p>
 		<button type="button">Get Started</button>
 	</main>
