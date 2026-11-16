@@ -33,9 +33,10 @@ No JavaScript or additional dependencies are required.
 If you're working with the source code, T'Pico can be built using Node.js and Lightning CSS.
 
 Clone the repository:
-
+```
 git clone https://github.com/dday9/t-pico.git
 cd t-pico
+```
 
 Install the build dependencies:
 ```
